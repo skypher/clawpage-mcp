@@ -67,3 +67,7 @@ See [SKILL.md](SKILL.md) for full API documentation.
 ## License
 
 MIT
+
+## Author
+
+Leslie Polzer, freelance developer for LLM integration and MCP servers: [llm-integration.de](https://llm-integration.de/) (German)
